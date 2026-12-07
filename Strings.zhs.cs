@@ -12,6 +12,9 @@ internal static partial class L
          "(the current modded progress is backed up first)"] =
             "将我的无模组进度和历史记录复制到这个模组存档\n（会先备份当前的模组进度）",
 
+        // SSMM's Control Panel
+        ["Copy my unmodded progress and past runs into this modded save"] = "将我的无模组进度和历史记录复制到这个模组存档",
+
         // Status text
         ["Profile {0}:  unmodded {1}   modded {2}"] = "{0}号存档：  无模组 {1}   模组 {2}",
         ["none"] = "无",

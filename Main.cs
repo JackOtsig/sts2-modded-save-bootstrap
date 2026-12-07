@@ -19,7 +19,7 @@ namespace Sts2ModdedSaveBootstrap;
 public static class Main
 {
     public const string ModId = "Sts2ModdedSaveBootstrap";
-    public const string Version = "0.4.0";
+    public const string Version = "0.4.1";
 
     public static StsLogger Logger { get; } = new(ModId, LogType.Generic);
 
