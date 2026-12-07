@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Modded Save Bootstrap. Spec: docs/15-spec-modded-save-bootstrap.md
+
+    Stops Steam Cloud from deleting the save copy the game makes on the first modded launch, and
+    adds a button to redo that copy.
+
+    Zero-dependency. affects_gameplay is false: this touches save files only, never gameplay,
+    RNG or netcode, so co-op peers do not need it.
+  -->
+
+  <PropertyGroup>
+    <AssemblyName>Sts2ModdedSaveBootstrap</AssemblyName>
+    <RootNamespace>Sts2ModdedSaveBootstrap</RootNamespace>
+    <Version>0.4.0</Version>
+    <Sts2VerifiedAgainst>0.111.1</Sts2VerifiedAgainst>
+  </PropertyGroup>
+
+</Project>

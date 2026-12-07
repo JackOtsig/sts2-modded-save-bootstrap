@@ -1,0 +1,13 @@
+{
+  "id": "Sts2ModdedSaveBootstrap",
+  "name": "Modded Save Bootstrap",
+  "author": "Jack",
+  "description": "Keeps your unlocks and past runs the first time you play with mods, and adds a button in Settings > Saves to bring them back if they're already gone. The replaced file is backed up first.",
+  "version": "0.4.0",
+  "has_pck": false,
+  "has_dll": true,
+  "affects_gameplay": false,
+  "min_game_version": "0.111.1",
+  "dependencies": []
+}
+
