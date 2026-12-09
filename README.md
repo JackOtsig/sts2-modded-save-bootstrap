@@ -11,11 +11,11 @@ The game keeps a separate save for playing with mods. The first time you start i
 ## What this mod does
 
 - **If you haven't played with mods yet:** subscribe to this before your first modded launch and your unlocks, stats and past runs carry over. There's nothing to click.
-- **If your progress is already gone:** open Settings, go to the **Saves** tab and tick the box. It copies your normal progress and past runs into the modded save and updates Steam Cloud, so it stays. Then restart the game.
+- **If your progress is already gone:** open Settings, go to the **Saves** tab and tick the box. It copies your normal progress and past runs into the modded save and updates Steam Cloud, so it stays. Then restart the game. If you use SSMM (Slay the Spire Mod Menu), the button is in its Control Panel instead of the Saves tab, and you can choose which profiles to copy and whether to copy past runs.
 
 ## Good to know
 
-- The button replaces your modded progress, so anything you unlocked with mods on is swapped for your normal progress. The old file is backed up next to it first, and the tab shows you both files before you decide.
+- The button replaces your modded progress, so anything you unlocked with mods on is swapped for your normal progress. The old file is backed up next to it first, and you can see the size and date of both files before you decide.
 - Your normal save is only ever read, never changed.
 - If Steam Cloud already has modded progress from another PC, the automatic part leaves it alone.
 - It's new. It passes tests that run the game's own save code, but few people have used it yet. If you want to be careful, copy `%AppData%\SlayTheSpire2` somewhere safe first, and please leave a comment if anything goes wrong.
@@ -40,7 +40,7 @@ The code in this repo is under the [MIT license](LICENSE). This is an unofficial
 游戏会把使用模组时的进度存放在单独的存档中，第一次带模组启动时会复制你原来的进度。但如果开启了 Steam 云，云同步可能随即删除这份复制，于是你只能从零开始。你原来的存档仍然完好。
 
 - **还没有带模组玩过：**在第一次带模组启动之前订阅本模组，解锁内容、统计数据和历史记录就会自动保留。
-- **进度已经消失：**打开设置中的“存档设置”标签页并勾选选项。它会把原来的进度和历史记录复制到模组存档，并更新 Steam 云。然后重启游戏。
+- **进度已经消失：**打开设置中的“存档设置”标签页并勾选选项。它会把原来的进度和历史记录复制到模组存档，并更新 Steam 云。然后重启游戏。如果你使用 SSMM（Slay the Spire Mod Menu），该按钮位于它的控制面板中，而不在“存档设置”标签页，还可以选择要复制的存档以及是否复制历史记录。
 
 复制会替换当前的模组进度，旧文件会先备份在原文件旁边。你原来的存档只会被读取，不会被修改。本模组较新，建议先备份 %AppData%\SlayTheSpire2 文件夹，遇到问题请留言。多人游戏中其他玩家不需要安装。
 

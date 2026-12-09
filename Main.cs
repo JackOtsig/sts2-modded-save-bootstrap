@@ -13,13 +13,13 @@ namespace Sts2ModdedSaveBootstrap;
 /// on the first modded launch. With Steam Cloud on, its cloud sync then deletes that copy, and the
 /// modded save starts empty. Two parts:
 ///   * <see cref="FirstLaunchFix"/> stops that from happening, with nothing to click;
-///   * <see cref="SaveCopy"/>, the button in Settings > Saves, repairs a save that is already empty.
+///   * <see cref="SaveCopy"/>, a button in SSMM or else in Settings > Saves, repairs one that is already empty.
 /// </summary>
 [ModInitializer(nameof(Initialize))]
 public static class Main
 {
     public const string ModId = "Sts2ModdedSaveBootstrap";
-    public const string Version = "0.4.1";
+    public const string Version = "0.5.0";
 
     public static StsLogger Logger { get; } = new(ModId, LogType.Generic);
 

@@ -10,7 +10,8 @@ using Sts2Loc;
 namespace Sts2ModdedSaveBootstrap.Ui;
 
 /// <summary>
-/// Adds a "Saves" tab to the game's Settings screen with an explicit copy action.
+/// Adds a "Saves" tab to the game's Settings screen with an explicit copy action, for players without
+/// SSMM. With it, the same is on the mod's page there (<see cref="ModMenuPage"/>) and this tab isn't added.
 ///
 /// This part is a button because it replaces a save: the player decides, after seeing both files.
 ///
@@ -51,7 +52,8 @@ internal static class SaveSettingsTab
 
     private static void OnNodeAdded(Node node)
     {
-        if (node is not NSettingsTabManager manager) return;
+        // Asked here, not in Install: SSMM sets MenuApi after every mod has loaded.
+        if (node is not NSettingsTabManager manager || ModMenuPage.MenuApi >= 2) return;
         manager.Connect(
             Node.SignalName.Ready,
             Callable.From(() => { try { Inject(manager); } catch (Exception ex)

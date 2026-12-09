@@ -12,13 +12,22 @@ internal static partial class L
          "(the current modded progress is backed up first)"] =
             "將我的無模組進度和遊戲紀錄複製到這個模組存檔\n（會先備份當前的模組進度）",
 
-        // SSMM's Control Panel
-        ["Copy my unmodded progress and past runs into this modded save"] = "將我的無模組進度和遊戲紀錄複製到這個模組存檔",
+        // SSMM's settings and Control Panel
+        ["Profiles to copy"] = "要複製的存檔",
+        ["Open the list to see the size and date of each profile's unmodded and modded save."] =
+            "開啟列表可檢視每個存檔的無模組和模組檔案的大小與日期。",
+        ["Copy past runs too"] = "同時複製遊戲紀錄",
+        ["Adds the runs your modded save doesn't have. It never replaces one."] = "只新增模組存檔中沒有的遊戲紀錄，不會替換已有的記錄。",
+        ["Copy my unmodded progress into this modded save"] = "將我的無模組進度複製到這個模組存檔",
+        ["Copies the profiles chosen in this mod's settings. Restart the game afterwards."] =
+            "複製在本模組設定中選擇的存檔。完成後請重新啟動遊戲。",
+        ["The chosen profiles have no unmodded progress to copy."] = "所選存檔沒有可複製的無模組進度。",
 
         // Status text
         ["Profile {0}:  unmodded {1}   modded {2}"] = "{0}號存檔：  無模組 {1}   模組 {2}",
         ["none"] = "無",
         ["No save profiles found yet."] = "還沒有找到任何存檔。",
+        // SaveCopy.Warning: also the question SSMM asks before copying
         ["Copying replaces modded progress with your unmodded progress. " +
          "The current modded file is backed up next to it first."] =
             "複製會用你的無模組進度替換模組進度。當前的模組存檔檔案會先在同一位置備份。",
