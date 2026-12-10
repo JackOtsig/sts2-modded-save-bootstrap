@@ -3,7 +3,7 @@
   "name": "Modded Save Bootstrap",
   "author": "Jack",
   "description": "Keeps your unlocks and past runs the first time you play with mods, and adds a button in Settings > Saves (or in SSMM, if you have it) to bring them back if they're already gone. The replaced file is backed up first.",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "has_pck": false,
   "has_dll": true,
   "affects_gameplay": false,

@@ -35,6 +35,10 @@ internal static class SaveSettingsTab
     private const int ActHeadingHeight = 44;
     private const int RowHeight = 34;
 
+    /// <summary>The stock settings rows' label sizes: up to 28 px, never below 18 px when shrunk to fit.</summary>
+    private const int MinFontSize = 18;
+    private const int MaxFontSize = 28;
+
     private static bool _busy;
     private static MegaRichTextLabel? _statusLabel;
     private static NRunModifierTickbox? _actionRow;
@@ -118,6 +122,8 @@ internal static class SaveSettingsTab
             l.FitContent = true;
             l.ScrollActive = false;
             l.AutowrapMode = TextServer.AutowrapMode.WordSmart;
+            l.MinFontSize = MinFontSize;
+            l.MaxFontSize = MaxFontSize;
             l.CustomMinimumSize = new Vector2(l.CustomMinimumSize.X, height);
             content.AddChild(l);
             return l;
@@ -142,7 +148,7 @@ internal static class SaveSettingsTab
 
         // Safe only now that _Ready has run on everything.
         SetTabLabel(tab, L.T("Saves"));
-        heading.Text = L.T("MODDED SAVE");
+        heading.Text = L.T("Modded Save");
         SetRowText(_actionRow, L.T(
             "Copy my unmodded progress and past runs into this modded save\n" +
             "(the current modded progress is backed up first)"));

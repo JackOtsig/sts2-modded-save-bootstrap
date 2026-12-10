@@ -23,6 +23,12 @@ The game keeps a separate save for playing with mods. The first time you start i
 
 It doesn't change gameplay, so other players in co-op don't need it.
 
+![](docs/image.png)
+
+![](docs/01-nossmm-savebootstrap-settings-tab.png)
+
+![](docs/02-ssmm-ssmm-sts2moddedsavebootstrap.png)
+
 ## Building
 
 You need the .NET 9 SDK. Run `dotnet build -c Release`. It uses your installed copy of the game if it finds one, and public reference assemblies if it doesn't. The mod is `bin/Release/net9.0/Sts2ModdedSaveBootstrap.dll` plus `Sts2ModdedSaveBootstrap.json`.

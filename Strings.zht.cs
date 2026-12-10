@@ -7,7 +7,7 @@ internal static partial class L
     {
         // Settings > Saves tab
         ["Saves"] = "存檔設定",
-        ["MODDED SAVE"] = "模組存檔",
+        ["Modded Save"] = "模組存檔",
         ["Copy my unmodded progress and past runs into this modded save\n" +
          "(the current modded progress is backed up first)"] =
             "將我的無模組進度和遊戲紀錄複製到這個模組存檔\n（會先備份當前的模組進度）",
